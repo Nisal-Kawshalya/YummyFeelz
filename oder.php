@@ -45,8 +45,8 @@
             border-radius: 8px;
             box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
             width: 100%;
-            max-width: 600px; /* Maximum width of the form */
-            margin: 0 20px; /* Margin to prevent overflow on smaller screens */
+            max-width: 600px; 
+            margin: 0 20px; 
         }
 
         @media (max-width: 768px) {
